@@ -1,2 +1,4 @@
-# New Features
-* Generalize the changelog - GoReleaser is nice but to tightly coupled to Golang itself
+
+[New Features](dd) - Ideas, discussion, thoughts about new features for **Docker Volume Plugin for GlusterFS**
+
+
