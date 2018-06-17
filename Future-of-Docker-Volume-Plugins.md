@@ -1,1 +1,0 @@
-Is there a future for Docker Volume Plugins?
