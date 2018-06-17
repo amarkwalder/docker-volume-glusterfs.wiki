@@ -1,1 +1,1 @@
-Welcome to Docker Volume Plugin for GlusterFS
+Welcome to **Docker Volume Plugin for GlusterFS** Wiki!
